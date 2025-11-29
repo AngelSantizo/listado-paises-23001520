@@ -1,0 +1,7 @@
+{
+  "name": "ListadoPaises23001520",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
